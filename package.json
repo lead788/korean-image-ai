@@ -1,6 +1,6 @@
 {
   "name": "korean-image-ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "글 설명으로 이미지를 만드는 Node.js 라이브러리 | Generate images from text prompts.",
   "keywords": [
     "korean",
