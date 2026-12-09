@@ -1,0 +1,52 @@
+{
+  "name": "korean-image-ai",
+  "version": "1.0.0",
+  "description": "글 설명으로 이미지를 만드는 Node.js 라이브러리 | Generate images from text prompts.",
+  "keywords": [
+    "korean",
+    "korea",
+    "image-generation",
+    "text-to-image",
+    "ai-image",
+    "AI이미지",
+    "이미지생성",
+    "그림생성",
+    "썸네일생성",
+    "프롬프트이미지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ai_image_generation?utm_source=npm&utm_medium=lib&utm_campaign=korean-image-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-image-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-image-ai/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
